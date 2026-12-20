@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: github.com/did-hydra/travel-wiki
+  baseUrl: did-hydra.github.io/travel-wiki/
   ignorePatterns:
     - private
     - templates
