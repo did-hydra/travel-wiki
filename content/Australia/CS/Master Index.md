@@ -2,7 +2,7 @@
 
 # 🗂️ Hlavní rejstřík / Mapa stránek
 
-Vítejte v hlavním adresáři. Zde najdete přímé odkazy na každý článek, místo a průvodce v naší wiki, přehledně seřazené podle regionů.
+Vítejte v hlavním adresáři. Zde najdete přímé odkazy na každý článek, přehledně seřazené podle regionů.
 
 ### 🌐 Základní průvodci a doprava
 
