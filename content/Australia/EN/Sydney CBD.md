@@ -14,7 +14,7 @@ graph LR
 The Sydney CBD is the financial and cultural heart of the city. Geographically, it is a long, dense peninsula of skyscrapers bounded by the famous Sydney Harbour to the north, west, and east. Because it is surrounded by water, the city streets are not a perfect grid, and navigating can sometimes feel like walking through a concrete canyon that suddenly opens up to spectacular ocean views. The central spine of the CBD is **George Street**, a pedestrian-friendly boulevard serviced entirely by the [[Australia/EN/Sydney Light Rail]].
 
 ### 🗺️ Sydney CBD Landmark Map
-*(Map Image Placeholder: `![[CBD_Master_Map.jpg]]`)*
+*(Map Image Placeholder: ![[CBD_Master_Map.jpg]])*
 
 **Map Legend (All CBD Locations):**
 1. [[Australia/EN/Sydney Tower Eye]]
